@@ -1,1 +1,3 @@
-Welcome to the BINF wiki!
+###  Welcome to the BINF wiki!
+
+***
